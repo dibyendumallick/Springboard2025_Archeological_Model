@@ -1,0 +1,17 @@
+# Path to your dataset root directory
+path: C:/Users/adith/Documents/train_data/dataset_aftersplit/
+
+# Relative paths from the dataset root
+train: images/train  # or train/images depending on your structure
+val: images/val      # or val/images
+test: images/test
+
+# Number of classes
+nc: 4
+
+# Class names
+names:
+  0: stc_cl
+  1: cropfarmlands
+  2: non_archaeological_surfaces
+  3: heritage_sites
